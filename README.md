@@ -30,10 +30,12 @@ for this postpublication metadata update. The [release handoff](ZENODO_V1_3_RELE
 remains as historical preparation documentation. The older repository-wide
 checksum manifest does not certify this current Git checkout.
 
-## Earlier manuscript files (retained)
+## Earlier manuscript files (retained, superseded by v1.3)
 
-- [`paper/constructible_tower_approaching_pi.pdf`](paper/constructible_tower_approaching_pi.pdf)
-- [`paper/constructible_tower_approaching_pi.tex`](paper/constructible_tower_approaching_pi.tex)
+- [`archive/v1.2/constructible_tower_approaching_pi.pdf`](archive/v1.2/constructible_tower_approaching_pi.pdf)
+- [`archive/v1.2/constructible_tower_approaching_pi.tex`](archive/v1.2/constructible_tower_approaching_pi.tex)
+
+These v1.2 files were moved unchanged (byte-identical) from `paper/` on 2026-11-30 so that `paper/` holds only the current v1.3 source and PDF.
 
 ## Construction
 

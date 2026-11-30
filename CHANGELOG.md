@@ -1,5 +1,13 @@
 # Changelog
 
+## Repository maintenance — 2026-11-30 (no manuscript, result or licence changes)
+
+- Removed the committed Python bytecode under `scripts/__pycache__/` and added `.gitignore` (bytecode, LaTeX build artefacts, OS files). The previous manifest listed a `.gitignore` that had never been committed.
+- Added `.gitattributes` (`* -text`) so checkouts reproduce the committed bytes on every platform, matching the policy of `nseries-lean-verification`.
+- Preserved the previous `SHA256SUMS.txt` unchanged as `SHA256SUMS_historical_pre-2026-11-30.txt`. Generated a new active `SHA256SUMS.txt` over every tracked file except itself, hashing committed (index) bytes with `nseries-lean-verification/tools/make_sha256sums.py` (run unchanged).
+- Moved the superseded v1.2 manuscript (`constructible_tower_approaching_pi.tex/.pdf`) unchanged from `paper/` to `archive/v1.2/` and updated the README links. The current paper (v1.3, Zenodo 10.5281/zenodo.24109048) is unchanged.
+- Replaced `output/verification_console.txt`, which contained 11 lines of an unrelated tool traceback, with a fresh run of `python scripts/verify_constructible_tower.py` (exit 0). The fresh output is identical to the previous file apart from those 11 lines.
+
 ## Zenodo deposit — 2026-11-10
 
 - Author confirmed publication of v1.3 on Zenodo: https://doi.org/10.5281/zenodo.24109048.
